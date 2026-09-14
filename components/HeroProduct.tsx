@@ -83,7 +83,7 @@ export default function HeroProduct() {
             <div className="absolute -inset-3 rounded-[28px] bg-blue-500/[0.16] blur-2xl" />
             <div className="relative rounded-2xl border border-white/[0.12] bg-white/[0.08] p-3 shadow-2xl shadow-black/30">
               <img
-                src="/certificados/imagem-perfil.png"
+                src="/certificados/imagem-perfil.jpeg"
                 alt="Anderson Pereira"
                 className="aspect-[4/5] w-full rounded-xl object-cover"
               />
