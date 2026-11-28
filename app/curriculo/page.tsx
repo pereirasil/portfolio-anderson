@@ -48,10 +48,7 @@ export default function Curriculo() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-brand-surface to-slate-100 text-slate-900">
       <Navbar />
-      <motion.main
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.5 }}
+      <main
         className="mx-auto max-w-4xl px-4 py-8 pt-20 print:max-w-none print:px-0 print:py-0"
       >
         <article className="rounded-2xl border border-brand-border bg-brand-surface-elevated p-6 shadow-xl sm:p-8 print:rounded-none print:border-0 print:p-0 print:shadow-none">
@@ -150,17 +147,18 @@ export default function Curriculo() {
             </div>
           </section>
         </article>
-      </motion.main>
+      </main>
       <style jsx global>{`
         @media print {
           @page { size: A4; margin: 14mm; }
           body { background: #fff !important; color: #0f172a !important; }
           header.fixed, nav, button { display: none !important; }
           main { padding-top: 0 !important; }
-          .resume-section { break-inside: auto; page-break-inside: auto; }
+          .resume-section { display: block !important; break-inside: auto; page-break-inside: auto; margin-top: 14px !important; }
           .resume-section > h2 { break-after: avoid-page; page-break-after: avoid; }
-          .resume-item { break-inside: avoid; page-break-inside: avoid; }
-          main { transform: none !important; opacity: 1 !important; }
+          .resume-item { display: block !important; break-inside: auto; page-break-inside: auto; margin-top: 8px !important; padding: 9px !important; }
+          .resume-item p { margin-top: 5px !important; font-size: 9pt !important; line-height: 1.4 !important; }
+          main { transform: none !important; opacity: 1 !important; animation: none !important; }
           a { color: #334155 !important; text-decoration: none !important; }
         }
       `}</style>
