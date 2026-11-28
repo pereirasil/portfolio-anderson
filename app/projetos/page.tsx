@@ -1,84 +1,57 @@
-"use client";
-
+import Link from "next/link";
 import Navbar from "../../components/Navbar";
-import { motion } from "framer-motion";
-import { FaVoteYea } from "react-icons/fa";
-import { useState } from "react";
+import { FaArrowLeft, FaExternalLinkAlt, FaVoteYea } from "react-icons/fa";
+
+const projects = [
+  {
+    title: "Sistema de Gestão Escolar",
+    problem: "Organizar em um só lugar rotinas escolares, informações acadêmicas, pagamentos e comunicação entre os participantes da comunidade escolar.",
+    features: ["Gestão de alunos, professores e responsáveis", "Turmas, notas e frequência", "Financeiro, pagamentos e relatórios", "Comunicação em tempo real"],
+    technologies: ["React", "NestJS", "TypeScript", "MySQL", "Socket.IO", "Redis"],
+    demo: "https://escola.simplesmente.app/",
+    visual: "school",
+  },
+  {
+    title: "Sistema de Votação de Tarefas",
+    problem: "Projeto de votação de tarefas, conforme descrito na página de projetos existente.",
+    features: [],
+    technologies: [],
+    demo: "https://timeboard.site/",
+    visual: "voting",
+  },
+];
 
 export default function Projetos() {
-  const projetos = [
-    {
-      titulo: "Sistema de Votação de Tarefas",
-      descricao: "Um sistema simples para votação de tarefas. Clique para acessar!",
-      link: "https://timeboard.site/",
-      icone: <FaVoteYea size={48} className="text-brand-primary mb-4" />,
-    },
-    {
-      titulo: "Projeto Exemplo 2",
-      descricao: "Descrição do projeto exemplo 2.",
-      link: "https://timeboard.site/",
-      icone: <FaVoteYea size={48} className="text-brand-primary mb-4" />,
-    },
-    {
-      titulo: "Projeto Exemplo 3",
-      descricao: "Descrição do projeto exemplo 3.",
-      link: "https://timeboard.site/",
-      icone: <FaVoteYea size={48} className="text-brand-primary mb-4" />,
-    },
-  ];
-
-  const [currentIndex, setCurrentIndex] = useState(0);
-
-  const nextSlide = () => {
-    setCurrentIndex((prevIndex) => (prevIndex + 1) % projetos.length);
-  };
-
-  const prevSlide = () => {
-    setCurrentIndex((prevIndex) => (prevIndex - 1 + projetos.length) % projetos.length);
-  };
-
   return (
-    <div className="min-h-screen bg-brand-dark text-white">
+    <div className="min-h-screen bg-slate-950 text-white">
       <Navbar />
-      <main className="snap-y snap-mandatory h-screen overflow-y-scroll">
-        {/* Seção de Projetos */}
-        <section className="snap-start h-screen flex flex-col items-center justify-center bg-brand-dark">
-          <h1 className="text-4xl font-bold mb-8">Meus Projetos</h1>
-          <div className="relative w-full max-w-4xl">
-            <motion.div
-              key={currentIndex}
-              initial={{ opacity: 0, x: 100 }}
-              animate={{ opacity: 1, x: 0 }}
-              exit={{ opacity: 0, x: -100 }}
-              transition={{ duration: 0.5 }}
-              className="bg-brand-dark-surface p-6 rounded-lg shadow-lg flex flex-col items-center text-center border border-brand-dark-border"
-            >
-              {projetos[currentIndex].icone}
-              <h2 className="text-2xl font-bold mb-2">{projetos[currentIndex].titulo}</h2>
-              <p className="text-slate-400">{projetos[currentIndex].descricao}</p>
-              <a
-                href={projetos[currentIndex].link}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-4 text-slate-300 hover:text-white transition-colors"
-              >
-                Acessar Projeto
-              </a>
-            </motion.div>
-            <button
-              onClick={prevSlide}
-              className="absolute top-1/2 left-0 transform -translate-y-1/2 bg-brand-dark-surface p-2 rounded-full hover:bg-brand-dark-border border border-brand-dark-border"
-            >
-              {"<"}
-            </button>
-            <button
-              onClick={nextSlide}
-              className="absolute top-1/2 right-0 transform -translate-y-1/2 bg-brand-dark-surface p-2 rounded-full hover:bg-brand-dark-border border border-brand-dark-border"
-            >
-              {">"}
-            </button>
+      <main className="px-4 pb-20 pt-28 sm:px-6">
+        <div className="mx-auto max-w-6xl">
+          <Link href="/#projetos" className="inline-flex items-center gap-2 text-sm font-semibold text-slate-400 transition hover:text-white"><FaArrowLeft aria-hidden="true" /> Voltar ao portfólio</Link>
+          <div className="mb-10 mt-7 max-w-3xl">
+            <span className="text-xs font-bold uppercase tracking-[0.18em] text-cyan-300">Projetos</span>
+            <h1 className="mt-3 text-4xl font-extrabold sm:text-5xl">Soluções digitais em destaque</h1>
+            <p className="mt-4 text-base leading-7 text-slate-400">Projetos com demonstração disponível e informações registradas no portfólio.</p>
           </div>
-        </section>
+          <div className="grid gap-6 lg:grid-cols-2">
+            {projects.map((project) => (
+              <article key={project.title} className="overflow-hidden rounded-2xl border border-white/10 bg-white/[0.04] shadow-xl">
+                <div className={`flex min-h-52 flex-col items-center justify-center gap-3 border-b border-white/10 ${project.visual === "school" ? "bg-gradient-to-br from-blue-950 via-slate-900 to-cyan-950" : "bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-800"}`}>
+                  {project.visual === "school" ? <FaExternalLinkAlt size={32} className="text-cyan-200" aria-hidden="true" /> : <FaVoteYea size={42} className="text-cyan-200" aria-hidden="true" />}
+                  <span className="text-xs font-semibold uppercase tracking-[0.18em] text-slate-300">Demonstração online</span>
+                </div>
+                <div className="p-6 sm:p-8">
+                  <h2 className="text-2xl font-extrabold">{project.title}</h2>
+                  <p className="mt-3 text-sm leading-7 text-slate-300">{project.problem}</p>
+                  {project.features.length > 0 && <><h3 className="mt-6 text-xs font-bold uppercase tracking-[0.16em] text-slate-400">Funcionalidades</h3><ul className="mt-3 grid gap-2 sm:grid-cols-2">{project.features.map((feature)=><li key={feature} className="rounded-lg border border-white/10 bg-white/[0.03] px-3 py-2 text-sm text-slate-300">{feature}</li>)}</ul></>}
+                  {project.technologies.length > 0 && <div className="mt-5 flex flex-wrap gap-2">{project.technologies.map((tech)=><span key={tech} className="rounded-full border border-cyan-200/15 bg-cyan-200/[0.06] px-3 py-1 text-xs font-semibold text-cyan-100">{tech}</span>)}</div>}
+                  <a href={project.demo} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex min-h-11 items-center gap-2 rounded-lg bg-white px-4 py-2.5 text-sm font-bold text-slate-950 transition hover:bg-cyan-100">Ver demonstração <FaExternalLinkAlt size={12} aria-hidden="true" /></a>
+                </div>
+              </article>
+            ))}
+          </div>
+          <p className="mt-8 text-center text-xs text-slate-500">Links para GitHub não foram incluídos porque não há repositórios associados aos projetos no portfólio atual.</p>
+        </div>
       </main>
     </div>
   );

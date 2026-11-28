@@ -92,19 +92,6 @@ export default function Curriculo() {
                 technologies={["React Native", "React", "Node.js", "NestJS", "TypeScript", "Styled Components"]}
               />
               <Experience
-                company="Empresa Gestão de Pessoas e Serviços"
-                role="Cronoanalista"
-                period="Junho de 2016 · Janeiro de 2017"
-                description="Atuação na análise e acompanhamento de processos operacionais, realizando estudos de tempos e movimentos, monitoramento de atividades e identificação de oportunidades de melhoria na produtividade e eficiência dos processos."
-                technologies={[]}
-              />
-              <Experience
-                company="Idea Queue"
-                role="Desenvolvedor Full Stack"
-                description="Experiência no desenvolvimento de soluções com tecnologias do ecossistema JavaScript e Java, incluindo interfaces web, serviços, bancos de dados e ferramentas de containerização."
-                technologies={["Java", "Next.js", "React", "Node.js", "SQL", "NoSQL", "Docker"]}
-              />
-              <Experience
                 company="Força Nacional de Segurança Pública"
                 role="Atuação Operacional e Administrativa"
                 period="Fevereiro de 2017 · Dezembro de 2021"
@@ -112,11 +99,24 @@ export default function Curriculo() {
                 technologies={["Segurança pública", "Policiamento ostensivo", "Prevenção e combate ao tráfico de drogas", "Apoio às forças policiais", "Fiscalização e proteção ambiental", "Operações de fronteira", "Atividades administrativas", "Trabalho em equipe"]}
               />
               <Experience
+                company="Empresa Gestão de Pessoas e Serviços"
+                role="Cronoanalista"
+                period="Junho de 2016 · Janeiro de 2017"
+                description="Atuação na análise e acompanhamento de processos operacionais, realizando estudos de tempos e movimentos, monitoramento de atividades e identificação de oportunidades de melhoria na produtividade e eficiência dos processos."
+                technologies={[]}
+              />
+              <Experience
                 company="Exército Brasileiro"
                 role="Atuação Administrativa e Operacional"
                 period="Março de 2010 · Março de 2016"
                 description="Atuação nas áreas administrativa e operacional, incluindo operações de segurança pública em comunidades do Rio de Janeiro."
                 technologies={["Segurança pública", "Operações", "Atividades administrativas", "Trabalho em equipe"]}
+              />
+              <Experience
+                company="Idea Queue"
+                role="Desenvolvedor Full Stack"
+                description="Experiência no desenvolvimento de soluções com tecnologias do ecossistema JavaScript e Java, incluindo interfaces web, serviços, bancos de dados e ferramentas de containerização."
+                technologies={["Java", "Next.js", "React", "Node.js", "SQL", "NoSQL", "Docker"]}
               />
             </div>
           </section>
@@ -157,7 +157,10 @@ export default function Curriculo() {
           body { background: #fff !important; color: #0f172a !important; }
           header.fixed, nav, button { display: none !important; }
           main { padding-top: 0 !important; }
-          .resume-section { break-inside: avoid; page-break-inside: avoid; }
+          .resume-section { break-inside: auto; page-break-inside: auto; }
+          .resume-section > h2 { break-after: avoid-page; page-break-after: avoid; }
+          .resume-item { break-inside: avoid; page-break-inside: avoid; }
+          main { transform: none !important; opacity: 1 !important; }
           a { color: #334155 !important; text-decoration: none !important; }
         }
       `}</style>
@@ -171,7 +174,7 @@ function SectionTitle({ children }: { children: React.ReactNode }) {
 
 function Experience({ company, role, period, description, technologies }: { company: string; role: string; period?: string; description: string; technologies: string[] }) {
   return (
-    <div className="rounded-lg border border-brand-border bg-brand-surface p-5">
+    <div className="resume-item rounded-lg border border-brand-border bg-brand-surface p-5">
       <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
         <h3 className="text-lg font-bold text-slate-800">{company}</h3>
         {role && <p className="text-sm font-semibold text-brand-primary">{role}</p>}
@@ -185,7 +188,7 @@ function Experience({ company, role, period, description, technologies }: { comp
 
 function Credential({ title, institution, detail }: { title: string; institution: string; detail: string }) {
   return (
-    <div className="rounded-lg border border-brand-border bg-brand-surface p-4">
+    <div className="resume-item rounded-lg border border-brand-border bg-brand-surface p-4">
       <h3 className="text-sm font-bold leading-5 text-slate-800">{title}</h3>
       <p className="mt-1 text-sm text-slate-600">{institution}</p>
       <p className="mt-1 text-xs leading-5 text-slate-500">{detail}</p>

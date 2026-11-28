@@ -1,10 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { FaArrowRight, FaGithub, FaLinkedin } from "react-icons/fa";
-
-const LINKEDIN_URL = "https://www.linkedin.com/in/anderson-pereira-06a372429/";
-const GITHUB_URL = "https://github.com/pereirasil";
+import { FaArrowRight } from "react-icons/fa";
 
 export default function HeroProduct() {
   return (
@@ -24,13 +21,15 @@ export default function HeroProduct() {
             Desenvolvedor Full Stack
           </span>
 
-          <h1 className="mt-6 max-w-3xl text-4xl font-extrabold leading-tight text-white sm:text-5xl lg:text-6xl">
-            Transformo ideias em produtos digitais.
+          <p className="mt-6 text-sm font-semibold tracking-wide text-cyan-100/80">Anderson Pereira da Silva</p>
+          <h1 className="mt-2 max-w-3xl text-4xl font-extrabold leading-tight text-white sm:text-5xl lg:text-6xl">
+            Desenvolvedor Full Stack
           </h1>
 
           <p className="mt-6 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg">
-            Olá, eu sou Anderson Pereira, Desenvolvedor Web Full Stack. Desenvolvo aplicações modernas, APIs e sistemas
-            digitais com foco em performance, experiência do usuário e soluções para problemas reais.
+            Desenvolvedor de software com experiência na construção de aplicações web, mobile e soluções backend. Trabalho
+            com diferentes tecnologias para transformar ideias em aplicações funcionais, escaláveis e eficientes. Estou
+            sempre buscando novos desafios e oportunidades para evoluir profissionalmente.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
@@ -38,33 +37,16 @@ export default function HeroProduct() {
               href="#projetos"
               className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-brand-primary px-5 py-3 text-sm font-bold text-white shadow-lg shadow-blue-600/20 transition-colors hover:bg-brand-primary-hover"
             >
-              Ver projetos
+              Conheça meus projetos
               <FaArrowRight size={14} />
             </a>
             <a
-              href="#contato"
+              href="/curriculo"
               className="inline-flex min-h-12 items-center justify-center rounded-lg border border-white/[0.14] px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-white/10"
             >
-              Falar comigo
+              Visualize meu currículo
             </a>
-            <a
-              href={LINKEDIN_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-white/[0.14] px-4 py-3 text-sm font-semibold text-white/90 transition-colors hover:bg-white/10"
-            >
-              <FaLinkedin size={18} />
-              LinkedIn
-            </a>
-            <a
-              href={GITHUB_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-white/[0.14] px-4 py-3 text-sm font-semibold text-white/90 transition-colors hover:bg-white/10"
-            >
-              <FaGithub size={18} />
-              GitHub
-            </a>
+            <a href="#contato" className="inline-flex min-h-12 items-center justify-center rounded-lg border border-white/[0.14] px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-white/10">Entre em contato</a>
           </div>
 
           <div className="mt-8 text-sm font-medium text-slate-400">

@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Link from "next/link";
 import { useState } from "react";
 import { FaArrowRight, FaCheck, FaClipboard, FaExternalLinkAlt } from "react-icons/fa";
 import ChatDemo from "./ChatDemo";
@@ -89,6 +90,11 @@ export default function ProjectDemo() {
             </div>
           </div>
         </motion.article>
+        <div className="mt-6 text-center">
+          <Link href="/projetos" className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-slate-300 px-5 py-2.5 text-sm font-bold text-slate-800 transition hover:border-brand-primary hover:text-brand-primary">
+            Ver todos os projetos <FaArrowRight size={13} aria-hidden="true" />
+          </Link>
+        </div>
       </div>
     </section>
   );

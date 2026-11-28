@@ -13,7 +13,7 @@ import {
   FaServer,
   FaWhatsapp,
 } from "react-icons/fa";
-import { SiJavascript, SiNestjs, SiNextdotjs, SiPostgresql, SiRedis, SiTailwindcss, SiTypescript } from "react-icons/si";
+import { SiJavascript, SiNestjs, SiNextdotjs, SiPhp, SiPostgresql, SiRedis, SiTailwindcss, SiTypescript } from "react-icons/si";
 import NavbarNew from "../components/NavbarNew";
 import HeroProduct from "../components/HeroProduct";
 import ProjectDemo from "../components/ProjectDemo";
@@ -33,6 +33,7 @@ const techGroups = [
       { name: "Next.js", icon: SiNextdotjs },
       { name: "TypeScript", icon: SiTypescript },
       { name: "JavaScript", icon: SiJavascript },
+      { name: "React Native", icon: FaReact },
       { name: "Tailwind CSS", icon: SiTailwindcss },
     ],
   },
@@ -42,6 +43,8 @@ const techGroups = [
     items: [
       { name: "Node.js", icon: FaNodeJs },
       { name: "NestJS", icon: SiNestjs },
+      { name: "PHP", icon: SiPhp },
+      { name: "Java", icon: FaCode },
       { name: "APIs REST", icon: FaCode },
     ],
   },
@@ -52,6 +55,8 @@ const techGroups = [
       { name: "PostgreSQL", icon: SiPostgresql },
       { name: "PostGIS", icon: FaDatabase },
       { name: "Redis", icon: SiRedis },
+      { name: "SQL", icon: FaDatabase },
+      { name: "NoSQL", icon: FaDatabase },
     ],
   },
   {
@@ -60,8 +65,10 @@ const techGroups = [
     items: [
       { name: "Git", icon: FaCode },
       { name: "GitHub", icon: FaGithub },
+      { name: "Docker", icon: FaCode },
       { name: "Jest", icon: FaCode },
       { name: "Cypress", icon: FaCode },
+      { name: "APIs REST", icon: FaCode },
     ],
   },
 ];
@@ -152,6 +159,30 @@ export default function Home() {
           </div>
         </section>
 
+        <section id="experiencia" className="bg-brand-surface px-4 py-20 text-slate-950 sm:px-6 sm:py-24 scroll-mt-16">
+          <div className="mx-auto max-w-6xl">
+            <SectionIntro eyebrow="Experiência" title="Experiência construída em contextos diferentes" text="Desenvolvimento de software, análise de processos e atuação operacional e administrativa em segurança pública." />
+            <div className="grid gap-4 md:grid-cols-2">
+              {[
+                { company: "Markts", role: "Desenvolvedor Full Stack", period: "Fevereiro de 2024 · Agosto de 2025", text: "Desenvolvimento de aplicações e soluções digitais, trabalhando em componentes mobile e web e em serviços de backend.", stack: "React Native · React · Node.js · NestJS · TypeScript" },
+                { company: "Idea Queue", role: "Desenvolvimento de software", period: "", text: "Experiência no desenvolvimento de soluções com tecnologias Java e JavaScript, interfaces web, serviços, bancos de dados e containerização.", stack: "Java · Next.js · React · Node.js · SQL · NoSQL · Docker" },
+                { company: "Força Nacional de Segurança Pública", role: "Atuação Operacional e Administrativa", period: "Fevereiro de 2017 · Dezembro de 2021", text: "Missões de segurança pública, operações ostensivas, apoio a forças policiais estaduais, fiscalização e proteção ambiental com o ICMBio, operações em fronteiras e atividades administrativas.", stack: "Segurança pública · Policiamento ostensivo · Operações de fronteira · Apoio institucional" },
+                { company: "Empresa Gestão de Pessoas e Serviços", role: "Cronoanalista", period: "Junho de 2016 · Janeiro de 2017", text: "Análise e acompanhamento de processos operacionais, estudos de tempos e movimentos, monitoramento de atividades e identificação de oportunidades de melhoria da produtividade e eficiência.", stack: "Análise de processos · Tempos e movimentos · Melhoria de eficiência" },
+                { company: "Exército Brasileiro", role: "Atuação Administrativa e Operacional", period: "Março de 2010 · Março de 2016", text: "Atuação nas áreas administrativa e operacional, incluindo operações de segurança pública em comunidades do Rio de Janeiro.", stack: "Segurança pública · Operações · Atividades administrativas · Trabalho em equipe" },
+              ].map((experience, index) => (
+                <motion.article key={experience.company} initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: "-30px" }} transition={{ delay: index * 0.05 }} className="rounded-2xl border border-brand-border bg-white p-6 shadow-sm">
+                  <div className="flex flex-wrap items-start justify-between gap-2">
+                    <div><h3 className="text-lg font-extrabold text-slate-950">{experience.company}</h3><p className="mt-1 text-sm font-semibold text-brand-primary">{experience.role}</p></div>
+                    {experience.period && <span className="text-xs font-medium text-slate-500">{experience.period}</span>}
+                  </div>
+                  <p className="mt-4 text-sm leading-6 text-slate-600">{experience.text}</p>
+                  <p className="mt-4 border-t border-slate-100 pt-3 text-xs leading-5 text-slate-500">{experience.stack}</p>
+                </motion.article>
+              ))}
+            </div>
+          </div>
+        </section>
+
         <StoryBook />
 
         <section className="bg-slate-950 px-4 py-16 text-white sm:px-6 sm:py-20">
@@ -233,6 +264,15 @@ export default function Home() {
               >
                 <FaLinkedin size={18} />
                 LinkedIn
+              </a>
+              <a
+                href={GITHUB_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg border border-slate-200 bg-white px-5 py-3 text-sm font-bold text-slate-800 shadow-sm transition-colors hover:border-brand-primary hover:text-brand-primary"
+              >
+                <FaGithub size={18} />
+                GitHub
               </a>
             </motion.div>
           </div>

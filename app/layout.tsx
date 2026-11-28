@@ -11,8 +11,15 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  title: "Anderson Pereira - Portfolio",
-  description: "Portfolio pessoal de Anderson Pereira",
+  metadataBase: new URL("https://portfolio-pereira.vercel.app"),
+  title: "Anderson Pereira da Silva | Desenvolvedor Full Stack",
+  description: "Portfólio de Anderson Pereira da Silva, desenvolvedor Full Stack com experiência em aplicações web, mobile, APIs e soluções backend.",
+  openGraph: {
+    title: "Anderson Pereira da Silva | Desenvolvedor Full Stack",
+    description: "Projetos, experiência profissional e trajetória em desenvolvimento de software.",
+    type: "website",
+    locale: "pt_BR",
+  },
 };
 
 export default function RootLayout({
