@@ -49,17 +49,17 @@ export default function Curriculo() {
     <div className="min-h-screen bg-gradient-to-br from-brand-surface to-slate-100 text-slate-900">
       <Navbar />
       <main
-        className="mx-auto max-w-4xl px-4 py-8 pt-20 print:max-w-none print:px-0 print:py-0"
+        className="mx-auto max-w-4xl px-3 py-5 pt-20 sm:px-4 sm:py-8 sm:pt-20 print:max-w-none print:px-0 print:py-0"
       >
-        <article className="rounded-2xl border border-brand-border bg-brand-surface-elevated p-6 shadow-xl sm:p-8 print:rounded-none print:border-0 print:p-0 print:shadow-none">
+        <article className="rounded-2xl border border-brand-border bg-brand-surface-elevated p-4 shadow-xl sm:p-8 print:rounded-none print:border-0 print:p-0 print:shadow-none">
           <header className="border-b-2 border-brand-border pb-6 text-center print:border-slate-300">
-            <h1 className="text-4xl font-bold text-slate-900">Anderson Pereira da Silva</h1>
+            <h1 className="text-3xl font-bold leading-tight text-slate-900 sm:text-4xl">Anderson Pereira da Silva</h1>
             <p className="mt-2 text-lg font-semibold text-brand-primary">Desenvolvedor Full Stack</p>
             <div className="mt-4 flex flex-wrap justify-center gap-x-4 gap-y-1 text-sm text-slate-600">
               <span>Mesquita, RJ</span><span>anderson.informata@gmail.com</span><span>(21) 98141-3688</span>
             </div>
             <div className="mt-3 flex flex-wrap justify-center gap-4 text-sm">
-              <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className="text-brand-primary hover:text-brand-primary-hover print:text-slate-700">linkedin.com/in/anderson-pereira-06a372429</a>
+              <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className="break-all text-brand-primary hover:text-brand-primary-hover print:text-slate-700">linkedin.com/in/anderson-pereira-06a372429</a>
               <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer" className="text-brand-primary hover:text-brand-primary-hover print:text-slate-700">github.com/pereirasil</a>
             </div>
             <button

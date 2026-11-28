@@ -205,10 +205,10 @@ export default function StoryBook() {
   }, [certificate, next, previous]);
 
   return (
-    <section id="minha-historia" aria-labelledby="story-heading" className="relative overflow-hidden bg-slate-950 px-4 py-20 text-white sm:px-6 sm:py-28">
+    <section id="minha-historia" aria-labelledby="story-heading" className="relative overflow-hidden bg-slate-950 px-4 py-14 text-white sm:px-6 sm:py-24">
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_50%_15%,rgba(37,99,235,0.17),transparent_55%)]" />
       <div className="relative mx-auto max-w-6xl">
-        <div className="mx-auto mb-12 max-w-2xl text-center">
+        <div className="mx-auto mb-8 max-w-2xl text-center sm:mb-12">
           <span className="text-xs font-bold uppercase tracking-[0.2em] text-cyan-300">Uma trajetória de evolução</span>
           <h2 id="story-heading" className="mt-3 text-3xl font-extrabold sm:text-4xl">Minha história</h2>
           <p className="mt-4 text-sm leading-7 text-slate-400 sm:text-base">Abra o livro e acompanhe minha jornada da segurança pública ao desenvolvimento de software.</p>
@@ -216,13 +216,13 @@ export default function StoryBook() {
 
         <div className="story-stage mx-auto max-w-5xl" aria-live="polite">
           {current < 0 ? (
-            <motion.div key="cover" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} className="story-cover mx-auto flex min-h-[500px] max-w-3xl flex-col justify-between rounded-r-2xl p-8 sm:min-h-[560px] sm:p-14">
+            <motion.div key="cover" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} className="story-cover mx-auto flex min-h-[500px] max-w-3xl flex-col justify-between rounded-r-2xl p-5 sm:min-h-[560px] sm:p-14">
               <div className="flex items-center justify-between text-[10px] font-bold uppercase tracking-[0.22em] text-cyan-200/80"><span>Memórias & caminhos</span><FaBookOpen size={17} /></div>
               <div className="py-10">
                 <span className="text-xs font-bold uppercase tracking-[0.22em] text-cyan-300">Minha história profissional</span>
-                <h3 className="mt-5 font-serif text-4xl font-semibold leading-tight text-white sm:text-6xl">ANDERSON<br/>PEREIRA DA SILVA</h3>
-                <p className="mt-5 max-w-lg font-serif text-lg italic leading-8 text-slate-300">Uma trajetória de disciplina, aprendizado, evolução e tecnologia.</p>
-                <p className="mt-8 max-w-xl text-sm leading-7 text-slate-400">Cada etapa da minha vida contribuiu para construir o profissional que sou hoje. Minha trajetória começou com experiências que exigiram disciplina, responsabilidade e comprometimento. Com o tempo, encontrei na tecnologia uma nova oportunidade de crescimento, transformação e desenvolvimento. Este livro representa um pouco dessa jornada.</p>
+                <h3 className="mt-5 font-serif text-3xl font-semibold leading-tight text-white sm:text-6xl">ANDERSON<br/>PEREIRA DA SILVA</h3>
+                <p className="mt-4 max-w-lg font-serif text-base italic leading-7 text-slate-300 sm:mt-5 sm:text-lg sm:leading-8">Uma trajetória de disciplina, aprendizado, evolução e tecnologia.</p>
+                <p className="mt-5 max-w-xl text-sm leading-6 text-slate-400 sm:mt-8 sm:leading-7">Cada etapa da minha vida contribuiu para construir o profissional que sou hoje. Minha trajetória começou com experiências que exigiram disciplina, responsabilidade e comprometimento. Com o tempo, encontrei na tecnologia uma nova oportunidade de crescimento, transformação e desenvolvimento. Este livro representa um pouco dessa jornada.</p>
               </div>
               <div className="flex flex-wrap items-end justify-between gap-5 border-t border-white/10 pt-5">
                 <span className="font-serif text-sm italic text-slate-400">Uma história em constante evolução</span>
@@ -250,10 +250,10 @@ export default function StoryBook() {
         <div className="mx-auto mt-7 max-w-3xl">
           <div className="mb-4 flex items-center justify-between text-xs font-medium text-slate-400"><span>{current < 0 ? "Capa" : `Página ${current + 1} de ${pageCount}`}</span><span>{current < 0 ? "Pronto para começar" : `${Math.round(((current + 1) / pageCount) * 100)}% lido`}</span></div>
           <div className="h-1 overflow-hidden rounded-full bg-white/10"><motion.div className="h-full rounded-full bg-gradient-to-r from-blue-500 to-cyan-300" animate={{ width: `${current < 0 ? 0 : ((current + 1) / pageCount) * 100}%` }} transition={{ duration: reduceMotion ? 0 : 0.35 }} /></div>
-          <div className="mt-5 flex items-center justify-between gap-3">
-            <button onClick={previous} disabled={current < 0} aria-label="Voltar uma página" className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-white/10 px-4 text-sm font-semibold text-white transition hover:bg-white/10 disabled:cursor-not-allowed disabled:opacity-35"><FaArrowLeft aria-hidden="true" /> Voltar</button>
-            <div className="flex gap-1.5" aria-label="Navegação por páginas">{pages.map((page, index) => <button key={page.eyebrow} onClick={() => setCurrent(index)} aria-label={`Ir para página ${index + 1}: ${page.title}`} aria-current={current === index ? "page" : undefined} className={`h-2.5 w-2.5 rounded-full transition ${current === index ? "bg-cyan-300 ring-4 ring-cyan-300/15" : "bg-white/25 hover:bg-white/50"}`} />)}</div>
-            <button onClick={next} disabled={current >= pageCount - 1} aria-label={current < 0 ? "Começar minha história" : "Avançar uma página"} className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-white px-4 text-sm font-semibold text-slate-950 transition hover:bg-cyan-100 disabled:cursor-not-allowed disabled:opacity-35">{current < 0 ? "Começar" : "Avançar"} <FaArrowRight aria-hidden="true" /></button>
+          <div className="mt-5 flex items-center justify-between gap-2 sm:gap-3">
+            <button onClick={previous} disabled={current < 0} aria-label="Voltar uma página" className="inline-flex min-h-11 items-center gap-1.5 rounded-lg border border-white/10 px-3 text-xs font-semibold text-white transition hover:bg-white/10 disabled:cursor-not-allowed disabled:opacity-35 sm:gap-2 sm:px-4 sm:text-sm"><FaArrowLeft aria-hidden="true" /> Voltar</button>
+            <div className="hidden gap-1.5 sm:flex" aria-label="Navegação por páginas">{pages.map((page, index) => <button key={page.eyebrow} onClick={() => setCurrent(index)} aria-label={`Ir para página ${index + 1}: ${page.title}`} aria-current={current === index ? "page" : undefined} className={`h-2.5 w-2.5 rounded-full transition ${current === index ? "bg-cyan-300 ring-4 ring-cyan-300/15" : "bg-white/25 hover:bg-white/50"}`} />)}</div>
+            <button onClick={next} disabled={current >= pageCount - 1} aria-label={current < 0 ? "Começar minha história" : "Avançar uma página"} className="inline-flex min-h-11 items-center gap-1.5 rounded-lg bg-white px-3 text-xs font-semibold text-slate-950 transition hover:bg-cyan-100 disabled:cursor-not-allowed disabled:opacity-35 sm:gap-2 sm:px-4 sm:text-sm">{current < 0 ? "Começar" : "Avançar"} <FaArrowRight aria-hidden="true" /></button>
           </div>
           <p className="mt-3 text-center text-[11px] text-slate-500">Use as setas do teclado ou os controles para navegar.</p>
         </div>

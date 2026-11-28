@@ -19,7 +19,7 @@ const featuredTechs = ["React", "NestJS", "TypeScript", "MySQL", "Socket.IO", "R
 
 export default function ProjectDemo() {
   return (
-    <section id="projetos" className="bg-white px-4 py-20 text-slate-950 sm:px-6 sm:py-24 scroll-mt-16">
+    <section id="projetos" className="bg-white px-4 py-14 text-slate-950 sm:px-6 sm:py-20 lg:py-24 scroll-mt-16">
       <div className="mx-auto max-w-6xl">
         <motion.div
           initial={{ opacity: 0, y: 18 }}
@@ -44,16 +44,16 @@ export default function ProjectDemo() {
           className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 shadow-xl shadow-slate-200/70"
         >
           <div className="grid lg:grid-cols-[1.05fr_0.95fr]">
-            <div className="p-6 sm:p-8 lg:p-10">
-              <div className="mb-5 flex flex-wrap gap-2">
+            <div className="p-4 sm:p-8 lg:p-10">
+              <div className="mb-4 flex flex-wrap gap-1.5 sm:mb-5 sm:gap-2">
                 {featuredTechs.map((tech) => (
-                  <span key={tech} className="rounded-full border border-blue-100 bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">
+                  <span key={tech} className="rounded-full border border-blue-100 bg-blue-50 px-2.5 py-1 text-[11px] font-semibold text-blue-700 sm:px-3 sm:text-xs">
                     {tech}
                   </span>
                 ))}
               </div>
 
-              <h3 className="text-2xl font-extrabold text-slate-950 sm:text-3xl">
+              <h3 className="text-xl font-extrabold text-slate-950 sm:text-3xl">
                 Sistema de Gestão Escolar
               </h3>
               <p className="mt-4 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base">
@@ -61,9 +61,9 @@ export default function ProjectDemo() {
                 escola, professores e alunos.
               </p>
 
-              <div className="mt-7 grid gap-3 sm:grid-cols-2">
+              <div className="mt-5 grid gap-2.5 sm:mt-7 sm:grid-cols-2 sm:gap-3">
                 {featuredFeatures.map((feature) => (
-                  <div key={feature} className="flex items-start gap-3 rounded-lg border border-slate-200 bg-white p-4">
+                  <div key={feature} className="flex items-start gap-3 rounded-lg border border-slate-200 bg-white p-3 sm:p-4">
                     <span className="mt-0.5 inline-flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-blue-50 text-brand-primary">
                       <FaCheck size={11} />
                     </span>
@@ -84,7 +84,7 @@ export default function ProjectDemo() {
               </div>
             </div>
 
-            <div className="p-6 pt-0 sm:p-8 sm:pt-0 lg:hidden">
+            <div className="p-4 pt-0 sm:p-8 sm:pt-0 lg:hidden">
               <ProjectActions />
               <CredentialsBox />
             </div>
@@ -163,13 +163,13 @@ function CredentialsBox() {
             <div className="flex gap-2">
               <button
                 onClick={() => copy(cred.email)}
-                className="rounded-md border border-slate-200 bg-white px-3 py-2 text-xs font-bold text-slate-700 hover:border-brand-primary hover:text-brand-primary"
+                className="min-h-11 rounded-md border border-slate-200 bg-white px-3 py-2 text-xs font-bold text-slate-700 hover:border-brand-primary hover:text-brand-primary"
               >
                 Login
               </button>
               <button
                 onClick={() => copy(cred.password)}
-                className="rounded-md border border-slate-200 bg-white px-3 py-2 text-xs font-bold text-slate-700 hover:border-brand-primary hover:text-brand-primary"
+                className="min-h-11 rounded-md border border-slate-200 bg-white px-3 py-2 text-xs font-bold text-slate-700 hover:border-brand-primary hover:text-brand-primary"
               >
                 Senha
               </button>
