@@ -17,6 +17,7 @@ import { SiJavascript, SiNestjs, SiNextdotjs, SiPostgresql, SiRedis, SiTailwindc
 import NavbarNew from "../components/NavbarNew";
 import HeroProduct from "../components/HeroProduct";
 import ProjectDemo from "../components/ProjectDemo";
+import StoryBook from "../components/StoryBook";
 
 const WHATSAPP_NUMBER = "5521981413688";
 const EMAIL = "anderson.informata@gmail.com";
@@ -150,6 +151,8 @@ export default function Home() {
             </motion.div>
           </div>
         </section>
+
+        <StoryBook />
 
         <section className="bg-slate-950 px-4 py-16 text-white sm:px-6 sm:py-20">
           <div className="mx-auto max-w-6xl">

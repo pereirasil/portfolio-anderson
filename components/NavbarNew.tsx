@@ -12,6 +12,7 @@ export default function NavbarNew() {
     { label: "Projetos", href: "#projetos" },
     { label: "Tecnologias", href: "#tecnologias" },
     { label: "Sobre", href: "#sobre" },
+    { label: "Minha história", href: "#minha-historia" },
     { label: "Contato", href: "#contato" },
   ];
 
