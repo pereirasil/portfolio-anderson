@@ -6,6 +6,7 @@ import { FaDownload, FaGithub, FaLinkedin } from "react-icons/fa";
 
 const LINKEDIN_URL = "https://www.linkedin.com/in/anderson-pereira-06a372429/";
 const GITHUB_URL = "https://github.com/pereirasil";
+const PORTFOLIO_URL = "https://portfolio-pereira.vercel.app/";
 
 const skills = [
   "React", "React Native", "Next.js", "JavaScript", "TypeScript", "Node.js", "NestJS", "Java", "PHP",
@@ -59,6 +60,7 @@ export default function Curriculo() {
               <span>Mesquita, RJ</span><span>anderson.informata@gmail.com</span><span>(21) 98141-3688</span>
             </div>
             <div className="mt-3 flex flex-wrap justify-center gap-4 text-sm">
+              <a href={PORTFOLIO_URL} target="_blank" rel="noopener noreferrer" className="break-all text-brand-primary hover:text-brand-primary-hover print:text-slate-700">portfolio-pereira.vercel.app</a>
               <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className="break-all text-brand-primary hover:text-brand-primary-hover print:text-slate-700">linkedin.com/in/anderson-pereira-06a372429</a>
               <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer" className="text-brand-primary hover:text-brand-primary-hover print:text-slate-700">github.com/pereirasil</a>
             </div>
