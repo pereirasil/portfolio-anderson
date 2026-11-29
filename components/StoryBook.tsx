@@ -187,11 +187,22 @@ function StoryContent({ page, onCertificate }: { page: StoryPage; onCertificate:
 
 export default function StoryBook() {
   const [current, setCurrent] = useState(-1);
+  const [flipDirection, setFlipDirection] = useState<1 | -1>(1);
   const [certificate, setCertificate] = useState<Certificate | null>(null);
   const reduceMotion = useReducedMotion();
   const pageCount = pages.length;
-  const next = useCallback(() => setCurrent((value) => Math.min(pageCount - 1, value + 1)), [pageCount]);
-  const previous = useCallback(() => setCurrent((value) => Math.max(-1, value - 1)), []);
+  const next = useCallback(() => {
+    setFlipDirection(1);
+    setCurrent((value) => Math.min(pageCount - 1, value + 1));
+  }, [pageCount]);
+  const previous = useCallback(() => {
+    setFlipDirection(-1);
+    setCurrent((value) => Math.max(-1, value - 1));
+  }, []);
+  const goToPage = (index: number) => {
+    setFlipDirection(index >= current ? 1 : -1);
+    setCurrent(index);
+  };
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
@@ -236,9 +247,41 @@ export default function StoryBook() {
                 <div className="max-w-sm"><span className="font-serif text-5xl text-white/10">{String(current + 1).padStart(2, "0")}</span><p className="mt-4 font-serif text-2xl leading-snug text-white/90">{pages[current].title}</p><p className="mt-4 text-sm leading-7 text-slate-400">Disciplina, responsabilidade e curiosidade para seguir aprendendo e construir novos caminhos.</p></div>
                 <span className="text-xs text-slate-500">Minha trajetória · {pages[current].year ?? "presente"}</span>
               </div>
-              <div className="story-page-wrap relative min-h-[560px] overflow-hidden">
-                <AnimatePresence mode="wait" initial={false}>
-                  <motion.div key={current} initial={reduceMotion ? { opacity: 0 } : { opacity: 0, rotateY: 12, x: 18 }} animate={{ opacity: 1, rotateY: 0, x: 0 }} exit={reduceMotion ? { opacity: 0 } : { opacity: 0, rotateY: -10, x: -14 }} transition={{ duration: reduceMotion ? 0.12 : 0.42, ease: [0.22, 1, 0.36, 1] }} className="h-full min-h-[560px]">
+              <div className="story-page-wrap relative h-[min(78svh,700px)] min-h-[560px] overflow-hidden md:h-[680px]">
+                <AnimatePresence initial={false} custom={flipDirection} mode="sync">
+                  <motion.div
+                    key={current}
+                    custom={flipDirection}
+                    variants={{
+                      enter: (direction: 1 | -1) => reduceMotion
+                        ? { opacity: 0 }
+                        : { opacity: 0.88, rotateY: direction > 0 ? -8 : 8, x: direction > 0 ? 16 : -16 },
+                      center: (direction: 1 | -1) => ({
+                        opacity: 1,
+                        rotateY: 0,
+                        x: 0,
+                        zIndex: 1,
+                        transformOrigin: direction > 0 ? "left center" : "right center",
+                        transition: { duration: reduceMotion ? 0.16 : 0.62, ease: [0.22, 1, 0.36, 1] },
+                      }),
+                      exit: (direction: 1 | -1) => reduceMotion
+                        ? { opacity: 0, transition: { duration: 0.16 } }
+                        : {
+                            opacity: 1,
+                            rotateY: direction > 0 ? 178 : -178,
+                            transformOrigin: direction > 0 ? "left center" : "right center",
+                            x: direction > 0 ? -12 : 12,
+                            zIndex: 2,
+                            boxShadow: "0 16px 42px rgba(15, 23, 42, 0.32)",
+                            transition: { duration: 0.72, ease: [0.65, 0, 0.35, 1] },
+                          },
+                    }}
+                    initial="enter"
+                    animate="center"
+                    exit="exit"
+                    style={{ transformStyle: "preserve-3d", backfaceVisibility: "hidden" }}
+                    className="story-flip-page absolute inset-0 min-h-full"
+                  >
                     <StoryContent page={pages[current]} onCertificate={setCertificate} />
                   </motion.div>
                 </AnimatePresence>
@@ -252,7 +295,7 @@ export default function StoryBook() {
           <div className="h-1 overflow-hidden rounded-full bg-white/10"><motion.div className="h-full rounded-full bg-gradient-to-r from-blue-500 to-cyan-300" animate={{ width: `${current < 0 ? 0 : ((current + 1) / pageCount) * 100}%` }} transition={{ duration: reduceMotion ? 0 : 0.35 }} /></div>
           <div className="mt-5 flex items-center justify-between gap-2 sm:gap-3">
             <button onClick={previous} disabled={current < 0} aria-label="Voltar uma página" className="inline-flex min-h-11 items-center gap-1.5 rounded-lg border border-white/10 px-3 text-xs font-semibold text-white transition hover:bg-white/10 disabled:cursor-not-allowed disabled:opacity-35 sm:gap-2 sm:px-4 sm:text-sm"><FaArrowLeft aria-hidden="true" /> Voltar</button>
-            <div className="hidden gap-1.5 sm:flex" aria-label="Navegação por páginas">{pages.map((page, index) => <button key={page.eyebrow} onClick={() => setCurrent(index)} aria-label={`Ir para página ${index + 1}: ${page.title}`} aria-current={current === index ? "page" : undefined} className={`h-2.5 w-2.5 rounded-full transition ${current === index ? "bg-cyan-300 ring-4 ring-cyan-300/15" : "bg-white/25 hover:bg-white/50"}`} />)}</div>
+            <div className="hidden gap-1.5 sm:flex" aria-label="Navegação por páginas">{pages.map((page, index) => <button key={page.eyebrow} onClick={() => goToPage(index)} aria-label={`Ir para página ${index + 1}: ${page.title}`} aria-current={current === index ? "page" : undefined} className={`h-2.5 w-2.5 rounded-full transition ${current === index ? "bg-cyan-300 ring-4 ring-cyan-300/15" : "bg-white/25 hover:bg-white/50"}`} />)}</div>
             <button onClick={next} disabled={current >= pageCount - 1} aria-label={current < 0 ? "Começar minha história" : "Avançar uma página"} className="inline-flex min-h-11 items-center gap-1.5 rounded-lg bg-white px-3 text-xs font-semibold text-slate-950 transition hover:bg-cyan-100 disabled:cursor-not-allowed disabled:opacity-35 sm:gap-2 sm:px-4 sm:text-sm">{current < 0 ? "Começar" : "Avançar"} <FaArrowRight aria-hidden="true" /></button>
           </div>
           <p className="mt-3 text-center text-[11px] text-slate-500">Use as setas do teclado ou os controles para navegar.</p>
