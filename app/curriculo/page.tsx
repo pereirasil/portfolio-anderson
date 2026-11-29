@@ -74,7 +74,7 @@ export default function Curriculo() {
           <section className="resume-section mt-7">
             <SectionTitle>Resumo profissional</SectionTitle>
             <p className="text-sm leading-7 text-slate-700">
-              Desenvolvedor Full Stack com experiência registrada na Markts e na Idea Queue, atuando no desenvolvimento de aplicações e soluções digitais. Trabalha com tecnologias de frontend e backend, incluindo React, React Native, Next.js, Node.js, NestJS, TypeScript e Java. Graduado em Análise e Desenvolvimento de Sistemas pela UniFAVENI, com formação complementar em desenvolvimento web e cursos técnicos. Sua trajetória também inclui formações da SENASP e da Força Nacional, que contribuíram para sua disciplina, responsabilidade e capacidade de colaboração.
+              Sou desenvolvedor Full Stack e atuei na Markts e na Idea Queue no desenvolvimento de aplicações e soluções digitais. Trabalho com tecnologias de frontend e backend, incluindo React, React Native, Next.js, Node.js, NestJS, TypeScript e Java. Concluí a graduação em Análise e Desenvolvimento de Sistemas pela UniFAVENI e também tenho formação complementar em desenvolvimento web e cursos técnicos. Minha trajetória inclui formações da SENASP e da Força Nacional, experiências que fortaleceram minha disciplina, responsabilidade e capacidade de colaboração.
             </p>
           </section>
 
@@ -85,34 +85,34 @@ export default function Curriculo() {
                 company="Markts"
                 role="Desenvolvedor Full Stack"
                 period="Fevereiro de 2024 · Agosto de 2025"
-                description="Atuação no desenvolvimento de aplicações e soluções digitais, trabalhando em componentes mobile e web e em serviços de backend."
+                description="Atuei no desenvolvimento de aplicações e soluções digitais, trabalhando em componentes mobile e web e em serviços de backend."
                 technologies={["React Native", "React", "Node.js", "NestJS", "TypeScript", "Styled Components"]}
               />
               <Experience
                 company="Força Nacional de Segurança Pública"
                 role="Atuação Operacional e Administrativa"
                 period="Fevereiro de 2017 · Dezembro de 2021"
-                description="Experiência em diversas missões de segurança pública, com atuação em operações ostensivas voltadas à prevenção e ao combate ao tráfico de drogas, em apoio e atuação conjunta com forças policiais estaduais. Participação em ações de fiscalização e proteção ambiental em conjunto com o ICMBio, operações em regiões de fronteira internacional e atividades de segurança pública em diferentes cenários operacionais. Também desempenhei funções na área administrativa, contribuindo para a organização, controle e suporte às atividades institucionais."
+                description="Participei de missões de segurança pública e atuei em operações ostensivas voltadas à prevenção e ao combate ao tráfico de drogas, em apoio e atuação conjunta com forças policiais estaduais. Também participei de ações de fiscalização e proteção ambiental com o ICMBio, de operações em regiões de fronteira internacional e de atividades de segurança pública em diferentes cenários operacionais. Na área administrativa, contribuí para a organização, o controle e o suporte às atividades institucionais."
                 technologies={["Segurança pública", "Policiamento ostensivo", "Prevenção e combate ao tráfico de drogas", "Apoio às forças policiais", "Fiscalização e proteção ambiental", "Operações de fronteira", "Atividades administrativas", "Trabalho em equipe"]}
               />
               <Experience
                 company="Empresa Gestão de Pessoas e Serviços"
                 role="Cronoanalista"
                 period="Junho de 2016 · Janeiro de 2017"
-                description="Atuação na análise e acompanhamento de processos operacionais, realizando estudos de tempos e movimentos, monitoramento de atividades e identificação de oportunidades de melhoria na produtividade e eficiência dos processos."
+                description="Analisei e acompanhei processos operacionais, realizei estudos de tempos e movimentos, monitorei atividades e identifiquei oportunidades para melhorar a produtividade e a eficiência dos processos."
                 technologies={[]}
               />
               <Experience
                 company="Exército Brasileiro"
                 role="Atuação Administrativa e Operacional"
                 period="Março de 2010 · Março de 2016"
-                description="Atuação nas áreas administrativa e operacional, incluindo operações de segurança pública em comunidades do Rio de Janeiro."
+                description="Atuei nas áreas administrativa e operacional, incluindo operações de segurança pública em comunidades do Rio de Janeiro."
                 technologies={["Segurança pública", "Operações", "Atividades administrativas", "Trabalho em equipe"]}
               />
               <Experience
                 company="Idea Queue"
                 role="Desenvolvedor Full Stack"
-                description="Experiência no desenvolvimento de soluções com tecnologias do ecossistema JavaScript e Java, incluindo interfaces web, serviços, bancos de dados e ferramentas de containerização."
+                description="Desenvolvi soluções com tecnologias dos ecossistemas JavaScript e Java, incluindo interfaces web, serviços, bancos de dados e ferramentas de containerização."
                 technologies={["Java", "Next.js", "React", "Node.js", "SQL", "NoSQL", "Docker"]}
               />
             </div>
