@@ -31,7 +31,7 @@ export default function HeroProduct() {
 
           <p className="mt-4 max-w-2xl text-sm leading-7 text-slate-300 sm:mt-6 sm:text-lg sm:leading-8">
             <span className="sm:hidden">Desenvolvo aplicações web, mobile e APIs que transformam ideias em soluções funcionais. Estou sempre em busca de novos desafios e aprendizado.</span>
-            <span className="hidden sm:inline">Desenvolvedor de software com experiência na construção de aplicações web, mobile e soluções backend. Trabalho com diferentes tecnologias para transformar ideias em aplicações funcionais, escaláveis e eficientes. Estou sempre buscando novos desafios e oportunidades para evoluir profissionalmente.</span>
+            <span className="hidden sm:inline">Sou desenvolvedor de software e tenho experiência na construção de aplicações web, mobile e soluções backend. Trabalho com diferentes tecnologias para transformar ideias em aplicações funcionais, escaláveis e eficientes. Estou sempre em busca de novos desafios e oportunidades para evoluir profissionalmente.</span>
           </p>
 
           <div className="mt-6 grid grid-cols-3 gap-2 sm:mt-8 sm:flex sm:flex-row sm:flex-wrap sm:gap-3">
