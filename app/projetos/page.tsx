@@ -10,7 +10,7 @@ const projects = [
     technologies: ["HTML/CSS/JavaScript", "NestJS", "TypeScript", "PostgreSQL", "Mercado Pago"],
     demo: "https://anderson-dev-academy.vercel.app/",
     visual: "academy",
-    image: "https://anderson-dev-academy.vercel.app/og-image.jpg?v=2",
+    image: "https://anderson-dev-academy.vercel.app/og-image.jpg?v=3",
   },
   {
     title: "Sistema de Gestão Escolar",

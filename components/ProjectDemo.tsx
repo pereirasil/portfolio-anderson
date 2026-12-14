@@ -8,7 +8,7 @@ import ChatDemo from "./ChatDemo";
 
 const SCHOOL_URL = "https://escola.simplesmente.app/";
 const ACADEMY_URL = "https://anderson-dev-academy.vercel.app/";
-const ACADEMY_IMAGE = "https://anderson-dev-academy.vercel.app/og-image.jpg?v=2";
+const ACADEMY_IMAGE = "https://anderson-dev-academy.vercel.app/og-image.jpg?v=3";
 
 const academyFeatures = [
   "12 trilhas e 450 exercícios práticos",
