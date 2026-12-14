@@ -7,6 +7,17 @@ import { FaArrowRight, FaCheck, FaClipboard, FaExternalLinkAlt } from "react-ico
 import ChatDemo from "./ChatDemo";
 
 const SCHOOL_URL = "https://escola.simplesmente.app/";
+const ACADEMY_URL = "https://anderson-dev-academy.vercel.app/";
+const ACADEMY_IMAGE = "https://anderson-dev-academy.vercel.app/og-image.jpg?v=2";
+
+const academyFeatures = [
+  "12 trilhas e 450 exercícios práticos",
+  "Certificados verificáveis e desafio diário",
+  "Grupos de estudos Premium e competição",
+  "XP, sequência, conquistas e entrevista técnica",
+];
+
+const academyTechs = ["HTML/CSS/JavaScript", "NestJS", "TypeScript", "PostgreSQL", "Mercado Pago"];
 
 const featuredFeatures = [
   "Gestão de alunos, professores e responsáveis",
@@ -36,6 +47,46 @@ export default function ProjectDemo() {
             para usuários finais.
           </p>
         </motion.div>
+
+
+        <motion.article
+          initial={{ opacity: 0, y: 22 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-40px" }}
+          className="mb-8 overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 shadow-xl shadow-slate-200/70"
+        >
+          <div className="grid lg:grid-cols-[1.05fr_0.95fr]">
+            <div className="p-4 sm:p-8 lg:p-10">
+              <span className="mb-4 inline-flex rounded-full bg-green-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-green-800">Projeto em destaque</span>
+              <div className="mb-4 flex flex-wrap gap-1.5 sm:mb-5 sm:gap-2">
+                {academyTechs.map((tech) => (
+                  <span key={tech} className="rounded-full border border-green-100 bg-green-50 px-2.5 py-1 text-[11px] font-semibold text-green-800 sm:px-3 sm:text-xs">{tech}</span>
+                ))}
+              </div>
+              <h3 className="text-xl font-extrabold text-slate-950 sm:text-3xl">Anderson Dev Academy</h3>
+              <p className="mt-4 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base">
+                Plataforma gratuita para aprender programação na prática, com trilhas gamificadas, exercícios, projetos e comunidade para desenvolvedores iniciantes.
+              </p>
+              <div className="mt-5 grid gap-2.5 sm:mt-7 sm:grid-cols-2 sm:gap-3">
+                {academyFeatures.map((feature) => (
+                  <div key={feature} className="flex items-start gap-3 rounded-lg border border-slate-200 bg-white p-3 sm:p-4">
+                    <span className="mt-0.5 inline-flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-green-50 text-green-700"><FaCheck size={11} /></span>
+                    <span className="text-sm font-medium leading-6 text-slate-700">{feature}</span>
+                  </div>
+                ))}
+              </div>
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                <a href={ACADEMY_URL} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-green-600 px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-green-700">
+                  Ver projeto <FaExternalLinkAlt size={13} />
+                </a>
+              </div>
+            </div>
+            <div className="flex items-center justify-center border-t border-slate-200 bg-green-50 p-4 lg:min-h-full lg:border-l lg:border-t-0 lg:p-5">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={ACADEMY_IMAGE} alt="Anderson Dev Academy — Aprenda programação na prática" className="w-full rounded-xl border border-green-100 shadow-lg" loading="lazy" />
+            </div>
+          </div>
+        </motion.article>
 
         <motion.article
           initial={{ opacity: 0, y: 22 }}

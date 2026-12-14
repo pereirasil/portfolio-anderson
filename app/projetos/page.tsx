@@ -4,6 +4,15 @@ import { FaArrowLeft, FaExternalLinkAlt, FaVoteYea } from "react-icons/fa";
 
 const projects = [
   {
+    title: "Anderson Dev Academy",
+    problem: "Plataforma gratuita para aprender programação na prática, com trilhas gamificadas, exercícios, projetos e comunidade para desenvolvedores iniciantes.",
+    features: ["12 trilhas e 450 exercícios práticos", "Certificados verificáveis e desafio diário", "Grupos de estudos Premium e competição", "XP, sequência, conquistas e entrevista técnica"],
+    technologies: ["HTML/CSS/JavaScript", "NestJS", "TypeScript", "PostgreSQL", "Mercado Pago"],
+    demo: "https://anderson-dev-academy.vercel.app/",
+    visual: "academy",
+    image: "https://anderson-dev-academy.vercel.app/og-image.jpg?v=2",
+  },
+  {
     title: "Sistema de Gestão Escolar",
     problem: "Organizar em um só lugar rotinas escolares, informações acadêmicas, pagamentos e comunicação entre os participantes da comunidade escolar.",
     features: ["Gestão de alunos, professores e responsáveis", "Turmas, notas e frequência", "Financeiro, pagamentos e relatórios", "Comunicação em tempo real"],
@@ -36,10 +45,15 @@ export default function Projetos() {
           <div className="grid gap-6 lg:grid-cols-2">
             {projects.map((project) => (
               <article key={project.title} className="overflow-hidden rounded-2xl border border-white/10 bg-white/[0.04] shadow-xl">
+                {"image" in project && project.image ? (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={project.image} alt={project.title} className="aspect-[1200/630] w-full border-b border-white/10 object-cover" loading="lazy" />
+                ) : (
                 <div className={`flex min-h-52 flex-col items-center justify-center gap-3 border-b border-white/10 ${project.visual === "school" ? "bg-gradient-to-br from-blue-950 via-slate-900 to-cyan-950" : "bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-800"}`}>
                   {project.visual === "school" ? <FaExternalLinkAlt size={32} className="text-cyan-200" aria-hidden="true" /> : <FaVoteYea size={42} className="text-cyan-200" aria-hidden="true" />}
                   <span className="text-xs font-semibold uppercase tracking-[0.18em] text-slate-300">Demonstração online</span>
                 </div>
+                )}
                 <div className="p-6 sm:p-8">
                   <h2 className="text-2xl font-extrabold">{project.title}</h2>
                   <p className="mt-3 text-sm leading-7 text-slate-300">{project.problem}</p>
