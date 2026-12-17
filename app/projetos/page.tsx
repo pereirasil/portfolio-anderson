@@ -6,7 +6,7 @@ const projects = [
   {
     title: "Anderson Dev Academy",
     problem: "Plataforma gratuita para aprender programação na prática, com trilhas gamificadas, exercícios, projetos e comunidade para desenvolvedores iniciantes.",
-    features: ["12 trilhas e 450 exercícios práticos", "Certificados verificáveis e desafio diário", "Grupos de estudos Premium e competição", "XP, sequência, conquistas e entrevista técnica"],
+    features: ["13 trilhas e 540 exercícios práticos", "Certificados verificáveis e desafio diário", "Grupos de estudos Premium e competição", "XP, sequência, conquistas e entrevista técnica"],
     technologies: ["HTML/CSS/JavaScript", "NestJS", "TypeScript", "PostgreSQL", "Mercado Pago"],
     demo: "https://anderson-dev-academy.vercel.app/",
     visual: "academy",

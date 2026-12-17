@@ -11,7 +11,7 @@ const ACADEMY_URL = "https://anderson-dev-academy.vercel.app/";
 const ACADEMY_IMAGE = "https://anderson-dev-academy.vercel.app/og-image.jpg?v=3";
 
 const academyFeatures = [
-  "12 trilhas e 450 exercícios práticos",
+  "13 trilhas e 540 exercícios práticos",
   "Certificados verificáveis e desafio diário",
   "Grupos de estudos Premium e competição",
   "XP, sequência, conquistas e entrevista técnica",
