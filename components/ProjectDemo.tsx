@@ -29,12 +29,12 @@ const featuredFeatures = [
 const featuredTechs = ["React", "NestJS", "TypeScript", "MySQL", "Socket.IO", "Redis"];
 
 const demoSites = [
-  { title: "Site para Salão de Beleza", segment: "Salão de Beleza", description: "Demonstração de site para salão de beleza com apresentação de serviços e agendamento pelo WhatsApp.", url: "https://proposta-salao.vercel.app/" },
-  { title: "Site para Barbearia", segment: "Barbearia", description: "Demonstração de site para barbearia com serviços, horários e agendamento pelo WhatsApp.", url: "https://proposta-barbearia.vercel.app/" },
-  { title: "Site para Pizzaria", segment: "Pizzaria", description: "Demonstração de site para pizzaria com cardápio, carrinho de compras e pedido pelo WhatsApp.", url: "https://proposta-pizzaria.vercel.app/" },
-  { title: "Site para Lanchonete", segment: "Lanchonete", description: "Demonstração de site para lanchonete com cardápio, combos, carrinho e pedido pelo WhatsApp.", url: "https://proposta-lanche.vercel.app/" },
-  { title: "Site para Studio de Cabelo", segment: "Studio de Cabelo", description: "Demonstração de site para studio de cabelo com serviços e agendamento pelo WhatsApp.", url: "https://proposta-cabelo.vercel.app/" },
-  { title: "Site para Restaurante", segment: "Restaurante", description: "Demonstração de site para restaurante com cardápio, marmitex, carrinho e pedido pelo WhatsApp.", url: "https://proposta-restaurante.vercel.app/" },
+  { title: "Site para Salão de Beleza", segment: "Salão de Beleza", description: "Demonstração de site para salão de beleza com apresentação de serviços e agendamento pelo WhatsApp.", url: "https://proposta-salao.vercel.app/", image: "/projetos/salao.svg" },
+  { title: "Site para Barbearia", segment: "Barbearia", description: "Demonstração de site para barbearia com serviços, horários e agendamento pelo WhatsApp.", url: "https://proposta-barbearia.vercel.app/", image: "/projetos/barbearia.svg" },
+  { title: "Site para Pizzaria", segment: "Pizzaria", description: "Demonstração de site para pizzaria com cardápio, carrinho de compras e pedido pelo WhatsApp.", url: "https://proposta-pizzaria.vercel.app/", image: "/projetos/pizzaria.svg" },
+  { title: "Site para Lanchonete", segment: "Lanchonete", description: "Demonstração de site para lanchonete com cardápio, combos, carrinho e pedido pelo WhatsApp.", url: "https://proposta-lanche.vercel.app/", image: "/projetos/lanche.svg" },
+  { title: "Site para Studio de Cabelo", segment: "Studio de Cabelo", description: "Demonstração de site para studio de cabelo com serviços e agendamento pelo WhatsApp.", url: "https://proposta-cabelo.vercel.app/", image: "/projetos/cabelo.svg" },
+  { title: "Site para Restaurante", segment: "Restaurante", description: "Demonstração de site para restaurante com cardápio, marmitex, carrinho e pedido pelo WhatsApp.", url: "https://proposta-restaurante.vercel.app/", image: "/projetos/restaurante.svg" },
 ];
 
 export default function ProjectDemo() {
@@ -160,7 +160,10 @@ export default function ProjectDemo() {
         </div>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {demoSites.map((site) => (
-            <article key={site.url} className="flex flex-col rounded-2xl border border-slate-200 bg-slate-50 p-5 shadow-sm">
+            <article key={site.url} className="flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 shadow-sm">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={site.image} alt={site.title} className="aspect-[1200/630] w-full object-cover" loading="lazy" />
+              <div className="flex flex-1 flex-col p-5">
               <span className="mb-3 inline-flex w-fit rounded-full bg-blue-50 px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-blue-700">{site.segment}</span>
               <h4 className="text-lg font-extrabold text-slate-950">{site.title}</h4>
               <p className="mt-2 flex-1 text-sm leading-6 text-slate-600">{site.description}</p>
@@ -172,6 +175,7 @@ export default function ProjectDemo() {
               <a href={site.url} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-slate-950 px-4 py-2.5 text-sm font-bold text-white transition-colors hover:bg-brand-primary">
                 Ver demonstração <FaExternalLinkAlt size={12} aria-hidden="true" />
               </a>
+              </div>
             </article>
           ))}
         </div>

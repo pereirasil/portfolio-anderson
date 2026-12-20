@@ -35,6 +35,7 @@ const projects = [
     technologies: ["HTML5", "CSS3", "JavaScript"],
     demo: "https://proposta-salao.vercel.app/",
     visual: "demo",
+    image: "/projetos/salao.svg",
   },
   {
     title: "Site para Barbearia",
@@ -43,6 +44,7 @@ const projects = [
     technologies: ["HTML5", "CSS3", "JavaScript"],
     demo: "https://proposta-barbearia.vercel.app/",
     visual: "demo",
+    image: "/projetos/barbearia.svg",
   },
   {
     title: "Site para Pizzaria",
@@ -51,6 +53,7 @@ const projects = [
     technologies: ["HTML5", "CSS3", "JavaScript"],
     demo: "https://proposta-pizzaria.vercel.app/",
     visual: "demo",
+    image: "/projetos/pizzaria.svg",
   },
   {
     title: "Site para Lanchonete",
@@ -59,6 +62,7 @@ const projects = [
     technologies: ["HTML5", "CSS3", "JavaScript"],
     demo: "https://proposta-lanche.vercel.app/",
     visual: "demo",
+    image: "/projetos/lanche.svg",
   },
   {
     title: "Site para Studio de Cabelo",
@@ -67,6 +71,7 @@ const projects = [
     technologies: ["HTML5", "CSS3", "JavaScript"],
     demo: "https://proposta-cabelo.vercel.app/",
     visual: "demo",
+    image: "/projetos/cabelo.svg",
   },
   {
     title: "Site para Restaurante",
@@ -75,6 +80,7 @@ const projects = [
     technologies: ["HTML5", "CSS3", "JavaScript"],
     demo: "https://proposta-restaurante.vercel.app/",
     visual: "demo",
+    image: "/projetos/restaurante.svg",
   },
 ];
 
