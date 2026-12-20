@@ -28,6 +28,15 @@ const featuredFeatures = [
 
 const featuredTechs = ["React", "NestJS", "TypeScript", "MySQL", "Socket.IO", "Redis"];
 
+const demoSites = [
+  { title: "Site para Salão de Beleza", segment: "Salão de Beleza", description: "Demonstração de site para salão de beleza com apresentação de serviços e agendamento pelo WhatsApp.", url: "https://proposta-salao.vercel.app/" },
+  { title: "Site para Barbearia", segment: "Barbearia", description: "Demonstração de site para barbearia com serviços, horários e agendamento pelo WhatsApp.", url: "https://proposta-barbearia.vercel.app/" },
+  { title: "Site para Pizzaria", segment: "Pizzaria", description: "Demonstração de site para pizzaria com cardápio, carrinho de compras e pedido pelo WhatsApp.", url: "https://proposta-pizzaria.vercel.app/" },
+  { title: "Site para Lanchonete", segment: "Lanchonete", description: "Demonstração de site para lanchonete com cardápio, combos, carrinho e pedido pelo WhatsApp.", url: "https://proposta-lanche.vercel.app/" },
+  { title: "Site para Studio de Cabelo", segment: "Studio de Cabelo", description: "Demonstração de site para studio de cabelo com serviços e agendamento pelo WhatsApp.", url: "https://proposta-cabelo.vercel.app/" },
+  { title: "Site para Restaurante", segment: "Restaurante", description: "Demonstração de site para restaurante com cardápio, marmitex, carrinho e pedido pelo WhatsApp.", url: "https://proposta-restaurante.vercel.app/" },
+];
+
 export default function ProjectDemo() {
   return (
     <section id="projetos" className="bg-white px-4 py-14 text-slate-950 sm:px-6 sm:py-20 lg:py-24 scroll-mt-16">
@@ -141,6 +150,31 @@ export default function ProjectDemo() {
             </div>
           </div>
         </motion.article>
+
+        <div className="mb-6 mt-12 max-w-3xl">
+          <span className="text-xs font-bold uppercase tracking-[0.18em] text-brand-primary">Demonstrações</span>
+          <h3 className="mt-2 text-2xl font-extrabold text-slate-950 sm:text-3xl">Sites para comércios</h3>
+          <p className="mt-3 text-sm leading-7 text-slate-600 sm:text-base">
+            Demonstrações responsivas para salões, barbearias e alimentação, com agendamento ou pedido pelo WhatsApp.
+          </p>
+        </div>
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {demoSites.map((site) => (
+            <article key={site.url} className="flex flex-col rounded-2xl border border-slate-200 bg-slate-50 p-5 shadow-sm">
+              <span className="mb-3 inline-flex w-fit rounded-full bg-blue-50 px-3 py-1 text-[11px] font-bold uppercase tracking-wide text-blue-700">{site.segment}</span>
+              <h4 className="text-lg font-extrabold text-slate-950">{site.title}</h4>
+              <p className="mt-2 flex-1 text-sm leading-6 text-slate-600">{site.description}</p>
+              <div className="mt-4 flex flex-wrap gap-1.5">
+                {["HTML5", "CSS3", "JavaScript"].map((tech) => (
+                  <span key={tech} className="rounded-full border border-blue-100 bg-white px-2.5 py-1 text-[11px] font-semibold text-blue-700">{tech}</span>
+                ))}
+              </div>
+              <a href={site.url} target="_blank" rel="noopener noreferrer" className="mt-5 inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-slate-950 px-4 py-2.5 text-sm font-bold text-white transition-colors hover:bg-brand-primary">
+                Ver demonstração <FaExternalLinkAlt size={12} aria-hidden="true" />
+              </a>
+            </article>
+          ))}
+        </div>
         <div className="mt-6 text-center">
           <Link href="/projetos" className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-slate-300 px-5 py-2.5 text-sm font-bold text-slate-800 transition hover:border-brand-primary hover:text-brand-primary">
             Ver todos os projetos <FaArrowRight size={13} aria-hidden="true" />
