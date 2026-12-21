@@ -82,6 +82,15 @@ const projects = [
     visual: "demo",
     image: "/projetos/restaurante.svg",
   },
+  {
+    title: "Loja de moda masculina",
+    problem: "Demonstração de loja virtual de moda masculina com busca, filtros por marca e categoria, compra rápida, carrinho e pedido pelo WhatsApp.",
+    features: ["Busca e filtros por marca e categoria", "Compra rápida com cor e tamanho", "Carrinho e pedido pelo WhatsApp"],
+    technologies: ["HTML5", "CSS3", "JavaScript"],
+    demo: "https://proposta-loja-bay.vercel.app/",
+    visual: "demo",
+    image: "/projetos/loja.svg",
+  },
 ];
 
 export default function Projetos() {

@@ -35,6 +35,7 @@ const demoSites = [
   { title: "Site para Lanchonete", segment: "Lanchonete", description: "Demonstração de site para lanchonete com cardápio, combos, carrinho e pedido pelo WhatsApp.", url: "https://proposta-lanche.vercel.app/", image: "/projetos/lanche.svg" },
   { title: "Site para Studio de Cabelo", segment: "Studio de Cabelo", description: "Demonstração de site para studio de cabelo com serviços e agendamento pelo WhatsApp.", url: "https://proposta-cabelo.vercel.app/", image: "/projetos/cabelo.svg" },
   { title: "Site para Restaurante", segment: "Restaurante", description: "Demonstração de site para restaurante com cardápio, marmitex, carrinho e pedido pelo WhatsApp.", url: "https://proposta-restaurante.vercel.app/", image: "/projetos/restaurante.svg" },
+  { title: "Loja de moda masculina", segment: "Moda Masculina", description: "Demonstração de loja virtual de moda masculina com busca, filtros por marca e categoria, compra rápida, carrinho e pedido pelo WhatsApp.", url: "https://proposta-loja-bay.vercel.app/", image: "/projetos/loja.svg" },
 ];
 
 export default function ProjectDemo() {
@@ -155,7 +156,7 @@ export default function ProjectDemo() {
           <span className="text-xs font-bold uppercase tracking-[0.18em] text-brand-primary">Demonstrações</span>
           <h3 className="mt-2 text-2xl font-extrabold text-slate-950 sm:text-3xl">Sites para comércios</h3>
           <p className="mt-3 text-sm leading-7 text-slate-600 sm:text-base">
-            Demonstrações responsivas para salões, barbearias e alimentação, com agendamento ou pedido pelo WhatsApp.
+            Demonstrações responsivas para salões, barbearias, alimentação e moda, com agendamento ou pedido pelo WhatsApp.
           </p>
         </div>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
