@@ -4,13 +4,13 @@ import { FaArrowLeft, FaExternalLinkAlt } from "react-icons/fa";
 
 const projects = [
   {
-    title: "Anderson Dev Academy",
+    title: "Dev Academy Global",
     problem: "Plataforma gratuita para aprender programação na prática, com trilhas gamificadas, exercícios, projetos e comunidade para desenvolvedores iniciantes.",
     features: ["13 trilhas e 540 exercícios práticos", "Certificados verificáveis e desafio diário", "Grupos de estudos Premium e competição", "XP, sequência, conquistas e entrevista técnica"],
     technologies: ["HTML/CSS/JavaScript", "NestJS", "TypeScript", "PostgreSQL", "Mercado Pago"],
-    demo: "https://anderson-dev-academy.vercel.app/",
+    demo: "https://devacademyglobal.vercel.app/",
     visual: "academy",
-    image: "https://anderson-dev-academy.vercel.app/og-image.jpg?v=3",
+    image: "https://devacademyglobal.vercel.app/og-image.jpg?v=3",
   },
   {
     title: "Sistema de Gestão Escolar",

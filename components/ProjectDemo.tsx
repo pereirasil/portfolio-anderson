@@ -7,8 +7,8 @@ import { FaArrowRight, FaCheck, FaClipboard, FaExternalLinkAlt } from "react-ico
 import ChatDemo from "./ChatDemo";
 
 const SCHOOL_URL = "https://escola.simplesmente.app/";
-const ACADEMY_URL = "https://anderson-dev-academy.vercel.app/";
-const ACADEMY_IMAGE = "https://anderson-dev-academy.vercel.app/og-image.jpg?v=3";
+const ACADEMY_URL = "https://devacademyglobal.vercel.app/";
+const ACADEMY_IMAGE = "https://devacademyglobal.vercel.app/og-image.jpg?v=3";
 
 const academyFeatures = [
   "13 trilhas e 540 exercícios práticos",
@@ -73,7 +73,7 @@ export default function ProjectDemo() {
                   <span key={tech} className="rounded-full border border-green-100 bg-green-50 px-2.5 py-1 text-[11px] font-semibold text-green-800 sm:px-3 sm:text-xs">{tech}</span>
                 ))}
               </div>
-              <h3 className="text-xl font-extrabold text-slate-950 sm:text-3xl">Anderson Dev Academy</h3>
+              <h3 className="text-xl font-extrabold text-slate-950 sm:text-3xl">Dev Academy Global</h3>
               <p className="mt-4 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base">
                 Plataforma gratuita para aprender programação na prática, com trilhas gamificadas, exercícios, projetos e comunidade para desenvolvedores iniciantes.
               </p>
@@ -93,7 +93,7 @@ export default function ProjectDemo() {
             </div>
             <div className="flex items-center justify-center border-t border-slate-200 bg-green-50 p-4 lg:min-h-full lg:border-l lg:border-t-0 lg:p-5">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={ACADEMY_IMAGE} alt="Anderson Dev Academy — Aprenda programação na prática" className="w-full rounded-xl border border-green-100 shadow-lg" loading="lazy" />
+              <img src={ACADEMY_IMAGE} alt="Dev Academy Global — Aprenda programação na prática" className="w-full rounded-xl border border-green-100 shadow-lg" loading="lazy" />
             </div>
           </div>
         </motion.article>
