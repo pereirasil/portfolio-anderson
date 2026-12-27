@@ -28,6 +28,29 @@ const featuredFeatures = [
 
 const featuredTechs = ["React", "NestJS", "TypeScript", "MySQL", "Socket.IO", "Redis"];
 
+const contestProjects = [
+  {
+    title: "Preparação Guarda Municipal de Maricá",
+    badge: "Produto real · Concursos",
+    description: "Plataforma independente de preparação para a Guarda Municipal de Maricá, com questões comentadas, simulados inteligentes, plano de estudos, revisões e acompanhamento de desempenho.",
+    features: ["2.050 questões comentadas", "Prova oficial Maricá 2019 + questões autorais estilo Selecon", "Monte seu Simulado nos modos Aprender, Prova e Revisão", "Plano de estudos, revisões, desempenho e central administrativa"],
+    techs: ["HTML/CSS/JavaScript", "Node.js", "PostgreSQL", "Mercado Pago", "Vercel"],
+    url: "https://guarda-marica.vercel.app/",
+    image: "https://guarda-marica.vercel.app/hero-3d.webp",
+    alt: "Preparação Guarda Municipal de Maricá",
+  },
+  {
+    title: "Preparação PMERJ — Soldado",
+    badge: "Produto real · Concursos",
+    description: "Plataforma independente de preparação para Soldado da PMERJ, estruturada pelo último edital, com questões comentadas, provas oficiais, simulados, plano de estudos e desempenho.",
+    features: ["3.063 questões comentadas", "3 últimas provas oficiais de Soldado identificadas por banca e ano", "Simulado completo de 50 questões e preparação para redação", "Plano de estudos, revisões, desempenho e central administrativa"],
+    techs: ["HTML/CSS/JavaScript", "Node.js", "PostgreSQL", "Mercado Pago", "Vercel"],
+    url: "https://preparacao-pmerj.vercel.app/",
+    image: "https://preparacao-pmerj.vercel.app/hero-3d.jpg",
+    alt: "Preparação PMERJ — Soldado",
+  },
+];
+
 const demoSites = [
   { title: "Site para Salão de Beleza", segment: "Salão de Beleza", description: "Demonstração de site para salão de beleza com apresentação de serviços e agendamento pelo WhatsApp.", url: "https://proposta-salao.vercel.app/", image: "/projetos/salao.svg" },
   { title: "Site para Barbearia", segment: "Barbearia", description: "Demonstração de site para barbearia com serviços, horários e agendamento pelo WhatsApp.", url: "https://proposta-barbearia.vercel.app/", image: "/projetos/barbearia.svg" },
@@ -97,6 +120,50 @@ export default function ProjectDemo() {
             </div>
           </div>
         </motion.article>
+
+
+        <div className="mb-6 mt-12 max-w-3xl">
+          <span className="text-xs font-bold uppercase tracking-[0.18em] text-brand-primary">Concursos</span>
+          <h3 className="mt-2 text-2xl font-extrabold text-slate-950 sm:text-3xl">Plataformas de preparação</h3>
+          <p className="mt-3 text-sm leading-7 text-slate-600 sm:text-base">
+            Produtos reais publicados, com cadastro, pagamento, banco de questões, simulados e acompanhamento de desempenho.
+          </p>
+        </div>
+        <div className="mb-8 grid gap-5 lg:grid-cols-2">
+          {contestProjects.map((project) => (
+            <motion.article
+              key={project.url}
+              initial={{ opacity: 0, y: 22 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-40px" }}
+              className="flex flex-col overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 shadow-xl shadow-slate-200/70"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={project.image} alt={project.alt} className="aspect-[1200/630] w-full object-cover" loading="lazy" />
+              <div className="flex flex-1 flex-col p-5 sm:p-8">
+                <span className="mb-4 inline-flex w-fit rounded-full bg-amber-100 px-3 py-1 text-xs font-bold uppercase tracking-wide text-amber-800">{project.badge}</span>
+                <h3 className="text-xl font-extrabold text-slate-950 sm:text-2xl">{project.title}</h3>
+                <p className="mt-3 text-sm leading-7 text-slate-600 sm:text-base">{project.description}</p>
+                <div className="mt-5 grid gap-2.5">
+                  {project.features.map((feature) => (
+                    <div key={feature} className="flex items-start gap-3 rounded-lg border border-slate-200 bg-white p-3">
+                      <span className="mt-0.5 inline-flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-amber-50 text-amber-700"><FaCheck size={11} /></span>
+                      <span className="text-sm font-medium leading-6 text-slate-700">{feature}</span>
+                    </div>
+                  ))}
+                </div>
+                <div className="mt-5 flex flex-wrap gap-1.5">
+                  {project.techs.map((tech) => (
+                    <span key={tech} className="rounded-full border border-amber-100 bg-white px-2.5 py-1 text-[11px] font-semibold text-amber-800">{tech}</span>
+                  ))}
+                </div>
+                <a href={project.url} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex min-h-12 items-center justify-center gap-2 rounded-lg bg-slate-950 px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-brand-primary">
+                  Ver projeto <FaExternalLinkAlt size={13} />
+                </a>
+              </div>
+            </motion.article>
+          ))}
+        </div>
 
         <motion.article
           initial={{ opacity: 0, y: 22 }}
