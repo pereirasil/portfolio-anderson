@@ -39,6 +39,27 @@ const projects = [
     visual: "school",
   },
   {
+    title: "Dev Burguer",
+    problem: "Cardápio digital com pedidos online para hamburgueria delivery: o cliente monta o pedido, escolhe adicionais e forma de pagamento, e o pedido chega organizado no WhatsApp da loja, sem taxa de aplicativo.",
+    features: ["Cardápio por categorias com adicionais e observações", "Sacola com taxa de entrega e frete grátis acima de R$ 60", "Checkout com entrega/retirada e Pix, cartão ou dinheiro com troco", "Envio do pedido pelo WhatsApp e acompanhamento do status"],
+    technologies: ["HTML5", "CSS3", "JavaScript", "Vercel"],
+    demo: "https://dev-burguer-lac-iota.vercel.app/",
+    github: "https://github.com/pereirasil/dev-burguer",
+    visual: "demo",
+    image: "/projetos/lanche.svg",
+  },
+  {
+    title: "Dev Esmalteria",
+    problem: "Site com agendamento online para esmalteria: a cliente escolhe serviço, profissional, dia e horário dentro do funcionamento da casa e confirma pelo WhatsApp, sem trocar mensagens para marcar.",
+    features: ["Serviços com preços e duração", "Agendamento online com horários livres e ocupados", "Promoções da semana e galeria de inspirações", "Confirmação com protocolo e botão para o WhatsApp"],
+    technologies: ["HTML5", "CSS3", "JavaScript", "Vercel"],
+    // TODO: trocar pela URL de produção da Vercel quando o deploy da Dev Esmalteria concluir.
+    demo: "https://dev-esmalteria.vercel.app/",
+    github: "https://dev-esmalteria.vercel.app/",
+    visual: "demo",
+    image: "/projetos/salao.svg",
+  },
+  {
     title: "Site para Salão de Beleza",
     problem: "Demonstração de site para salão de beleza com apresentação de serviços e agendamento pelo WhatsApp.",
     features: ["Serviços e agendamento online", "Fluxo simples no celular", "Contato pelo WhatsApp"],
@@ -132,12 +153,12 @@ export default function Projetos() {
                   <p className="mt-3 text-sm leading-7 text-slate-300">{project.problem}</p>
                   {project.features.length > 0 && <><h3 className="mt-6 text-xs font-bold uppercase tracking-[0.16em] text-slate-400">Funcionalidades</h3><ul className="mt-3 grid gap-2 sm:grid-cols-2">{project.features.map((feature)=><li key={feature} className="rounded-lg border border-white/10 bg-white/[0.03] px-3 py-2 text-sm text-slate-300">{feature}</li>)}</ul></>}
                   {project.technologies.length > 0 && <div className="mt-5 flex flex-wrap gap-2">{project.technologies.map((tech)=><span key={tech} className="rounded-full border border-cyan-200/15 bg-cyan-200/[0.06] px-3 py-1 text-xs font-semibold text-cyan-100">{tech}</span>)}</div>}
-                  <a href={project.demo} target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex min-h-11 items-center gap-2 rounded-lg bg-white px-4 py-2.5 text-sm font-bold text-slate-950 transition hover:bg-cyan-100">Ver demonstração <FaExternalLinkAlt size={12} aria-hidden="true" /></a>
+                  <div className="mt-6 flex flex-wrap gap-3"><a href={project.demo} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-white px-4 py-2.5 text-sm font-bold text-slate-950 transition hover:bg-cyan-100">Ver demonstração <FaExternalLinkAlt size={12} aria-hidden="true" /></a>{"github" in project && project.github ? <a href={project.github} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-white/20 px-4 py-2.5 text-sm font-bold text-white transition hover:border-cyan-200/50 hover:text-cyan-100">Ver no GitHub <FaExternalLinkAlt size={12} aria-hidden="true" /></a> : null}</div>
                 </div>
               </article>
             ))}
           </div>
-          <p className="mt-8 text-center text-xs text-slate-500">Links para GitHub não foram incluídos porque não há repositórios associados aos projetos no portfólio atual.</p>
+          <p className="mt-8 text-center text-xs text-slate-500">Projetos com repositório público incluem também o link para o GitHub.</p>
         </div>
       </main>
     </div>
