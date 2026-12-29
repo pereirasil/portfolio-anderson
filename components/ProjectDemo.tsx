@@ -52,8 +52,8 @@ const contestProjects = [
 ];
 
 const demoSites = [
-  { title: "Dev Burguer", segment: "Hamburgueria Delivery", description: "Cardápio digital com pedidos online: adicionais, sacola, checkout com Pix/cartão/dinheiro e envio do pedido pelo WhatsApp, sem taxa de aplicativo.", url: "https://dev-burguer-lac-iota.vercel.app/", image: "/projetos/dev-burguer.svg" },
-  { title: "Dev Esmalteria", segment: "Esmalteria", description: "Site com agendamento online: serviço, profissional, dia e horário dentro do funcionamento da casa, com confirmação pelo WhatsApp.", url: "https://dev-esmalteria.vercel.app/", image: "/projetos/dev-esmalteria.svg" },
+  { title: "Dev Burguer", segment: "Hamburgueria Delivery", description: "Cardápio digital com pedidos online: adicionais, sacola, checkout com Pix/cartão/dinheiro e envio do pedido pelo WhatsApp, sem taxa de aplicativo.", url: "https://dev-burguer-lac-iota.vercel.app/", image: "/projetos/dev-burguer-3d.svg" },
+  { title: "Dev Esmalteria", segment: "Esmalteria", description: "Site com agendamento online: serviço, profissional, dia e horário dentro do funcionamento da casa, com confirmação pelo WhatsApp.", url: "https://dev-esmalteria.vercel.app/", image: "/projetos/dev-esmalteria-3d.svg" },
   { title: "Site para Salão de Beleza", segment: "Salão de Beleza", description: "Demonstração de site para salão de beleza com apresentação de serviços e agendamento pelo WhatsApp.", url: "https://proposta-salao.vercel.app/", image: "/projetos/salao.svg" },
   { title: "Site para Barbearia", segment: "Barbearia", description: "Demonstração de site para barbearia com serviços, horários e agendamento pelo WhatsApp.", url: "https://proposta-barbearia.vercel.app/", image: "/projetos/barbearia.svg" },
   { title: "Site para Pizzaria", segment: "Pizzaria", description: "Demonstração de site para pizzaria com cardápio, carrinho de compras e pedido pelo WhatsApp.", url: "https://proposta-pizzaria.vercel.app/", image: "/projetos/pizzaria.svg" },

@@ -46,7 +46,7 @@ const projects = [
     demo: "https://dev-burguer-lac-iota.vercel.app/",
     github: "https://github.com/pereirasil/dev-burguer",
     visual: "demo",
-    image: "/projetos/dev-burguer.svg",
+    image: "/projetos/dev-burguer-3d.svg",
   },
   {
     title: "Dev Esmalteria",
@@ -56,7 +56,7 @@ const projects = [
     demo: "https://dev-esmalteria.vercel.app/",
     github: "https://github.com/pereirasil/dev-Esmalteria",
     visual: "demo",
-    image: "/projetos/dev-esmalteria.svg",
+    image: "/projetos/dev-esmalteria-3d.svg",
   },
   {
     title: "Site para Salão de Beleza",
