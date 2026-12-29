@@ -19,7 +19,7 @@ const projects = [
     technologies: ["HTML/CSS/JavaScript", "Node.js", "PostgreSQL", "Mercado Pago", "Vercel"],
     demo: "https://guarda-marica.vercel.app/",
     visual: "contest",
-    image: "https://guarda-marica.vercel.app/hero-3d.webp",
+    image: "/projetos/guarda-marica.svg",
   },
   {
     title: "Preparação PMERJ — Soldado",

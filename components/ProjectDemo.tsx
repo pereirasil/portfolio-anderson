@@ -36,7 +36,7 @@ const contestProjects = [
     features: ["2.050 questões comentadas", "Prova oficial Maricá 2019 + questões autorais estilo Selecon", "Monte seu Simulado nos modos Aprender, Prova e Revisão", "Plano de estudos, revisões, desempenho e central administrativa"],
     techs: ["HTML/CSS/JavaScript", "Node.js", "PostgreSQL", "Mercado Pago", "Vercel"],
     url: "https://guarda-marica.vercel.app/",
-    image: "https://guarda-marica.vercel.app/hero-3d.webp",
+    image: "/projetos/guarda-marica.svg",
     alt: "Preparação Guarda Municipal de Maricá",
   },
   {
