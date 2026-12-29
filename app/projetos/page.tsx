@@ -53,9 +53,8 @@ const projects = [
     problem: "Site com agendamento online para esmalteria: a cliente escolhe serviço, profissional, dia e horário dentro do funcionamento da casa e confirma pelo WhatsApp, sem trocar mensagens para marcar.",
     features: ["Serviços com preços e duração", "Agendamento online com horários livres e ocupados", "Promoções da semana e galeria de inspirações", "Confirmação com protocolo e botão para o WhatsApp"],
     technologies: ["HTML5", "CSS3", "JavaScript", "Vercel"],
-    // TODO: trocar pela URL de produção da Vercel quando o deploy da Dev Esmalteria concluir.
     demo: "https://dev-esmalteria.vercel.app/",
-    github: "https://dev-esmalteria.vercel.app/",
+    github: "https://github.com/pereirasil/dev-Esmalteria",
     visual: "demo",
     image: "/projetos/salao.svg",
   },
