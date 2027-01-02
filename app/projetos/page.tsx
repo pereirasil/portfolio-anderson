@@ -39,6 +39,16 @@ const projects = [
     visual: "school",
   },
   {
+    title: "Dev Chá Revelação",
+    problem: "Convite interativo de Chá Revelação: o convidado abre o envelope animado, confirma presença pelo WhatsApp, vota na enquete Menino ou Menina e reserva um presente da lista sem repetir o presente de outro convidado.",
+    features: ["Envelope com selo dourado e animação de abertura com confete e balões", "Contagem regressiva ao vivo e confirmação de presença pelo WhatsApp", "Enquete Menino ou Menina com placar em porcentagem", "Lista de presentes com busca, filtros e reserva com trava anti-duplicidade", "Painel dos pais para ver reservas e palpites"],
+    technologies: ["HTML5", "CSS3", "JavaScript", "Node.js", "PostgreSQL", "Vercel"],
+    demo: "https://dev-cha-revelacao.vercel.app/",
+    github: "https://github.com/pereirasil/dev-cha-revelacao",
+    visual: "demo",
+    image: "/projetos/dev-cha-revelacao-3d.svg",
+  },
+  {
     title: "Dev Burguer",
     problem: "Cardápio digital com pedidos online para hamburgueria delivery: o cliente monta o pedido, escolhe adicionais e forma de pagamento, e o pedido chega organizado no WhatsApp da loja, sem taxa de aplicativo.",
     features: ["Cardápio por categorias com adicionais e observações", "Sacola com taxa de entrega e frete grátis acima de R$ 60", "Checkout com entrega/retirada e Pix, cartão ou dinheiro com troco", "Envio do pedido pelo WhatsApp e acompanhamento do status"],

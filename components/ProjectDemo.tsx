@@ -52,6 +52,7 @@ const contestProjects = [
 ];
 
 const demoSites = [
+  { title: "Dev Chá Revelação", segment: "Convite Interativo", description: "Convite de Chá Revelação com envelope animado, contagem regressiva, enquete Menino ou Menina e lista de presentes com reserva online sem repetição.", url: "https://dev-cha-revelacao.vercel.app/", image: "/projetos/dev-cha-revelacao-3d.svg" },
   { title: "Dev Burguer", segment: "Hamburgueria Delivery", description: "Cardápio digital com pedidos online: adicionais, sacola, checkout com Pix/cartão/dinheiro e envio do pedido pelo WhatsApp, sem taxa de aplicativo.", url: "https://dev-burguer-lac-iota.vercel.app/", image: "/projetos/dev-burguer-3d.svg" },
   { title: "Dev Esmalteria", segment: "Esmalteria", description: "Site com agendamento online: serviço, profissional, dia e horário dentro do funcionamento da casa, com confirmação pelo WhatsApp.", url: "https://dev-esmalteria.vercel.app/", image: "/projetos/dev-esmalteria-3d.svg" },
   { title: "Site para Salão de Beleza", segment: "Salão de Beleza", description: "Demonstração de site para salão de beleza com apresentação de serviços e agendamento pelo WhatsApp.", url: "https://proposta-salao.vercel.app/", image: "/projetos/salao.svg" },
